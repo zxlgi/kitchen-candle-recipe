@@ -10,4 +10,4 @@ const dir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(dir, { recursive: true });
 writeFileSync(`${dir}/entry.txt`, recipe + "\n", "utf8");
 console.log(`wrote ${recipe.length} chars`);
-// entry for make.fun, written by an AI agent
+// candle recipe, checked against the 1000 character limit
